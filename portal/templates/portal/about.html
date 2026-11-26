@@ -1,0 +1,22 @@
+{% extends 'portal/base.html' %}
+
+{% block title %}About | CCS Campus Portal{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>About the CCS Student Portal</h1>
+
+    <h2>Portal Purpose</h2>
+    <p>This web portal was created to streamline communication between the Computer Studies department and its students, reducing missed deadlines and scattered announcements.</p>
+
+    <h2>Intended Users</h2>
+    <p>Designed primarily for undergraduate IT and Computer Science students, class representatives, and faculty coordinators.</p>
+
+    <h2>Accessibility Features Implemented</h2>
+    <ul>
+        <li><strong>High-Contrast Color Palette:</strong> Dark navy headers (<code>#16384f</code>) paired with crisp white text and dark slate body text (<code>#1e293b</code>) on an off-white background (<code>#f8fafc</code>) exceed WCAG AA contrast ratios.</li>
+        <li><strong>Keyboard-Friendly Navigation:</strong> Includes a "Skip to main content" link, visible high-contrast focus outlines (<code>#ffdb70</code>), and active-page indicators (<code>aria-current="page"</code>).</li>
+        <li><strong>Descriptive Alternative Text:</strong> All brand graphics include meaningful <code>alt</code> attributes for screen reader users.</li>
+    </ul>
+</section>
+{% endblock %}
